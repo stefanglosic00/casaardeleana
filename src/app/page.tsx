@@ -84,11 +84,12 @@ export default function CasaArdeleanaHome() {
 
       {/* --- HERO SECTION --- */}
       <header className="relative h-[90dvh] md:h-[85dvh] flex items-center justify-center overflow-hidden">
-         <Image 
-            src="/hero-ardelean.jpg" 
-            alt="Interior rustic" 
-            fill className="object-cover" 
-            priority 
+         <Image
+            src="/hero-ardelean.jpg"
+            alt="Interior rustic"
+            fill className="object-cover"
+            priority
+            unoptimized
          />
          <div className="absolute inset-0 bg-gradient-to-t from-ro-wood/90 via-ro-wood/40 to-transparent md:bg-black/40" />
          
@@ -120,10 +121,10 @@ export default function CasaArdeleanaHome() {
          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div className="relative">
                <div className="relative z-10 aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-white">
-                  <Image src="/about-1.jpg" alt="Local" fill className="object-cover" />
+                  <Image src="/about-1.jpg" alt="Local" fill className="object-cover" unoptimized />
                </div>
                <div className="absolute -bottom-6 -right-6 z-20 w-1/2 aspect-square rounded-2xl overflow-hidden shadow-2xl border-8 border-white hidden md:block">
-                  <Image src="/about-2.jpg" alt="Mancare" fill className="object-cover" />
+                  <Image src="/about-2.jpg" alt="Mancare" fill className="object-cover" unoptimized />
                </div>
                <div className="absolute -top-10 -left-10 w-32 h-32 bg-ro-mustard/20 rounded-full blur-3xl" />
             </div>
@@ -214,17 +215,17 @@ export default function CasaArdeleanaHome() {
             
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 h-[600px] md:h-[500px]">
                <div className="relative col-span-2 row-span-2 rounded-2xl overflow-hidden group">
-                  <Image src="/gallery-1.jpg" alt="Interior" fill className="object-cover group-hover:scale-110 transition duration-700" />
+                  <Image src="/gallery-1.jpg" alt="Interior" fill className="object-cover group-hover:scale-110 transition duration-700" unoptimized />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition" />
                </div>
                <div className="relative rounded-2xl overflow-hidden group">
-                  <Image src="/gallery-2.jpg" alt="Mancare" fill className="object-cover group-hover:scale-110 transition duration-700" />
+                  <Image src="/gallery-2.jpg" alt="Mancare" fill className="object-cover group-hover:scale-110 transition duration-700" unoptimized />
                </div>
                <div className="relative rounded-2xl overflow-hidden group">
-                  <Image src="/gallery-3.jpg" alt="Eveniment" fill className="object-cover group-hover:scale-110 transition duration-700" />
+                  <Image src="/gallery-3.jpg" alt="Eveniment" fill className="object-cover group-hover:scale-110 transition duration-700" unoptimized />
                </div>
                <div className="relative col-span-2 rounded-2xl overflow-hidden group">
-                  <Image src="/gallery-4.jpg" alt="Atmosfera" fill className="object-cover group-hover:scale-110 transition duration-700" />
+                  <Image src="/gallery-4.jpg" alt="Atmosfera" fill className="object-cover group-hover:scale-110 transition duration-700" unoptimized />
                </div>
             </div>
          </div>
